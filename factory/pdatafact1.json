@@ -1,0 +1,16 @@
+{
+	"name": "pdatafact1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7e7c920e-3007-4cdf-ad39-10123854f34c",
+		"tenantId": "57a8d727-6e98-4999-875f-986454a4e873"
+	}
+}
